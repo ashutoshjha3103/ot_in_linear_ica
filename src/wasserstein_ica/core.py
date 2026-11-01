@@ -167,7 +167,7 @@ class WassersteinICA:
     # VECTORIZED: Phase 2 
     # ========================================== 
     def optimize_symmetric(self, n_components=None, max_iter=300, lr=1.0, init_w=None,  
-                           optimizer='sgd', penalty_weight=10.0, use_sinkhorn=False,  
+                           optimizer='stiefel', penalty_weight=10.0, use_sinkhorn=False,  
                            reg=0.01, sinkhorn_iter=50, cost='l2', dither_sigma=0.0, 
                            batch_size=512): 
         

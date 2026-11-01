@@ -84,7 +84,7 @@ def amari_error(W, A):
     """
     W : estimated unmixing (d×d)
     A : true mixing (d×d)
-    Returns scalar ∈ [0, 1]; 0 = perfect separation.
+    Returns scalar ∈ [0, d-1]; 0 = perfect separation.
     """
     if W is None or np.any(np.isnan(W)):
         return np.nan
