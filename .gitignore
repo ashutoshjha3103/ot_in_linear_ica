@@ -247,3 +247,4 @@ signature_thesis-nobg.png
 rebuttal/
 
 exp/scratch_notebook_cluster.ipynb
+exp/results/*/shards/

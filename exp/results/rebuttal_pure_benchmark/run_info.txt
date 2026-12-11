@@ -1,0 +1,32 @@
+Pure-distribution benchmark rerun (arXiv v3, App. G); merged 2026-12-11 18:20
+configs: ['Pure Laplace', 'Pure Uniform', 'Pure Student-t', 'Pure Exponential']; dims: [10, 20, 30]; trials: 0-9; N=10000; mixtures: 120
+chi-square/Exponential check: PASS (X and A allclose for all 30 (d, trial) pairs)
+
+== OT-ICA job(s) ==
+job: otica
+commit: 3f2f75368ad7d2f3264e632daf35bb7c387253e0
+host: gpux2
+slurm_job_id: 43578
+python: 3.12.16
+numpy: 2.5.4
+scikit-learn: 1.9.1
+picard: 0.8.2
+pandas: 3.1.0
+threads: OMP=- MKL=- OPENBLAS=-
+torch: 2.14.1+cu126
+device: cuda
+gpu: NVIDIA GeForce RTX 2080 Ti
+torch_threads: 4
+
+== Baseline job(s) ==
+job: baselines
+commit: 3f2f75368ad7d2f3264e632daf35bb7c387253e0
+host: gpux2
+slurm_job_id: 43579
+python: 3.12.16
+numpy: 2.5.4
+scikit-learn: 1.9.1
+picard: 0.8.2
+pandas: 3.1.0
+threads: OMP=1 MKL=1 OPENBLAS=1
+
