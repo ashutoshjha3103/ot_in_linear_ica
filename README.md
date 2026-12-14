@@ -5,18 +5,21 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 **Master's thesis project — AAAI 2027 Main track and TPM UAI 2026 workshop paper**  
-**Author:** Ashutosh Jha<sup>3</sup>  
-**Master Thesis Supervisors:** Prof. Dr. Joachim Grammig<sup>4</sup>, Prof. Dr. Michel Besserve<sup>1,2</sup>, Dr. Simon Buchholz<sup>1</sup>, Prof. Dr. Augustin Kelava<sup>3</sup>  
-**AAAI 2027 Main Track and UAI 2026 TPM Workshop Paper Author List** Ashutosh Jha<sup>3</sup>, Prof. Dr. Michel Besserve<sup>1,2</sup>, Dr. Simon Buchholz<sup>1</sup>  
+**Author:** Ashutosh Jha<sup>1</sup>  
+**Master Thesis Supervisors:** Prof. Dr. Joachim Grammig<sup>4</sup>, Prof. Dr. Michel Besserve<sup>1,2,7</sup>, Dr. Simon Buchholz<sup>2,5,6</sup>, Prof. Dr. Augustin Kelava<sup>3</sup>  
+**AAAI 2027 Main Track and UAI 2026 TPM Workshop Paper Author List** Ashutosh Jha<sup>1</sup>, Prof. Dr. Michel Besserve<sup>1,2,7</sup>, Dr. Simon Buchholz<sup>2,5,6</sup>  
 **ArXiv** https://arxiv.org/abs/2607.14081  
 **UAI 2026 TPM Accepted Papers List** https://tractable-probabilistic-modeling.github.io/tpm2026/papers/  
 **Poster** [LinearICA_via_OT_poster_TPM_UAI2026.pdf](uai_workshop/uai_poster/LinearICA_via_OT_poster_TPM_UAI26.pdf)  
 **Program:** M.Sc. Quantitative Data Science Methods  
 **Affiliations:** 
-1. Max Planck Institute for Intelligent Systems, Tübingen
-2. Institute of Artificial Intelligence, TU Braunschweig
+1. Institute of Artificial Intelligence, TU Braunschweig
+2. Max Planck Institute for Intelligent Systems, Tübingen
 3. Methods Center, University of Tübingen
 4. Chair of Statistics, Econometrics and Empirical Economics, University of Tübingen
+5. Technical University of Munich
+6. Munich Center for Machine Learning
+7. L3S Research Center
 
 ---
 
